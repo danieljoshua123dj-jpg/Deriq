@@ -1,0 +1,2 @@
+# Deriq
+Ai project 
